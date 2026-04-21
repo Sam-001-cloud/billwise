@@ -1,0 +1,16 @@
+[
+  {
+    "sessionId": "52268ed4-7723-4765-abbd-a440ea48d1a5",
+    "tokenHashHex": "5dee5a436b3d6d355de70aa81ff27fd14e6b4e089a8e73b2520b18701dd3c53b",
+    "userId": "4c19b85f-99cd-475b-aac3-1c3a17f98dce",
+    "createdAt": "2026-04-16T18:26:05.604Z",
+    "expiresAt": "2026-05-16T18:26:05.604Z"
+  },
+  {
+    "sessionId": "65cf03a3-e0d7-4e1a-ab85-094ed7b317e6",
+    "tokenHashHex": "86e41fce06ddab9e956e5a92feb18df0695f7a6ca1d5b0b06a496f8b15f39d21",
+    "userId": "4c19b85f-99cd-475b-aac3-1c3a17f98dce",
+    "createdAt": "2026-04-16T18:35:06.967Z",
+    "expiresAt": "2026-05-16T18:35:06.967Z"
+  }
+]

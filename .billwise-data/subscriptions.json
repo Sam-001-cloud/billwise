@@ -1,0 +1,13 @@
+[
+  {
+    "subscriptionId": "024b332c-a2d5-4e94-a306-73e751eecbac",
+    "userId": "usr_demo",
+    "name": "Netflix",
+    "amount": 300,
+    "billingCycle": "monthly",
+    "nextBillingDate": "2020-07-06",
+    "category": "Entertainment",
+    "reminderEnabled": true,
+    "createdAt": "2026-04-17T08:49:42.551Z"
+  }
+]

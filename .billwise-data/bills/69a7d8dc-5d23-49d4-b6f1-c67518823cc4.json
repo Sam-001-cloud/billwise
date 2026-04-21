@@ -1,0 +1,57 @@
+{
+  "billId": "69a7d8dc-5d23-49d4-b6f1-c67518823cc4",
+  "userId": "user_78b6358bf8099_19d92ec91b7",
+  "originalFilename": "Le_Chef_Receipt____20180521103247___.jpeg",
+  "mimeType": "image/jpeg",
+  "uploadedAt": "2026-04-15T21:02:19.321Z",
+  "status": "complete",
+  "statusMessage": "Complete",
+  "activeStepIndex": 5,
+  "filePath": "/Users/amar/Documents/Saved Projects/BillWise/.billwise-data/uploads/69a7d8dc-5d23-49d4-b6f1-c67518823cc4-Le_Chef_Receipt____20180521103247___.jpeg",
+  "ocrText": "Netflix 499\nSwiggy 320\nElectricity Bill 2450\nGST 0",
+  "items": [
+    {
+      "item": "Netflix",
+      "amount": 499,
+      "category": "Subscription"
+    },
+    {
+      "item": "Swiggy",
+      "amount": 320,
+      "category": "Food"
+    },
+    {
+      "item": "Electricity Bill",
+      "amount": 2450,
+      "category": "Utilities"
+    },
+    {
+      "item": "GST",
+      "amount": 0,
+      "category": "Tax"
+    }
+  ],
+  "analytics": {
+    "total": 3269,
+    "categories": {
+      "Subscription": 499,
+      "Food": 320,
+      "Utilities": 2450,
+      "Tax": 0
+    },
+    "anomalies": [
+      "Utilities charge looks high vs typical month.",
+      "Recurring subscriptions detected."
+    ]
+  },
+  "insights": [
+    {
+      "text": "You have subscriptions—review if you still use them to save monthly.",
+      "severity": "info"
+    },
+    {
+      "text": "Electricity/utility spike detected—check for rate changes or late fees.",
+      "severity": "warning"
+    }
+  ]
+}

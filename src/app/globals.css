@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050608;
+  --foreground: #eef2f3;
+  --muted: rgba(238, 242, 243, 0.6);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: rgba(13, 146, 137, 0.35);
+}
+

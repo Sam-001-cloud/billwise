@@ -1,0 +1,325 @@
+{
+  "description": "Synthetic personal-finance style bills for training/evaluation (Kaggle-style schema).",
+  "bills": [
+    {
+      "bill_id": "1",
+      "text": "Swiggy 320\nNetflix 499",
+      "ground_truth": [
+        { "item": "Swiggy", "amount": 320, "category": "Food" },
+        { "item": "Netflix", "amount": 499, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "2",
+      "text": "Zomato 450\nElectricity Board 2450",
+      "ground_truth": [
+        { "item": "Zomato", "amount": 450, "category": "Food" },
+        { "item": "Electricity Board", "amount": 2450, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "3",
+      "text": "Spotify 199\nWater Corp 890",
+      "ground_truth": [
+        { "item": "Spotify", "amount": 199, "category": "Subscription" },
+        { "item": "Water Corp", "amount": 890, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "4",
+      "text": "Uber Eats 280\nGas Company 1200",
+      "ground_truth": [
+        { "item": "Uber Eats", "amount": 280, "category": "Food" },
+        { "item": "Gas Company", "amount": 1200, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "5",
+      "text": "Prime Video 149\nBroadband 799",
+      "ground_truth": [
+        { "item": "Prime Video", "amount": 149, "category": "Subscription" },
+        { "item": "Broadband", "amount": 799, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "6",
+      "text": "Restaurant XYZ 1200\nYouTube Premium 129",
+      "ground_truth": [
+        { "item": "Restaurant XYZ", "amount": 1200, "category": "Food" },
+        { "item": "YouTube Premium", "amount": 129, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "7",
+      "text": "Domino's 650\nMunicipal Tax 400",
+      "ground_truth": [
+        { "item": "Domino's", "amount": 650, "category": "Food" },
+        { "item": "Municipal Tax", "amount": 400, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "8",
+      "text": "McDonald's 420\nApple Music 99",
+      "ground_truth": [
+        { "item": "McDonald's", "amount": 420, "category": "Food" },
+        { "item": "Apple Music", "amount": 99, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "9",
+      "text": "Cafe Coffee Day 310\nPower Grid 3100",
+      "ground_truth": [
+        { "item": "Cafe Coffee Day", "amount": 310, "category": "Food" },
+        { "item": "Power Grid", "amount": 3100, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "10",
+      "text": "Dunzo Food 199\nSewage 250",
+      "ground_truth": [
+        { "item": "Dunzo Food", "amount": 199, "category": "Food" },
+        { "item": "Sewage", "amount": 250, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "11",
+      "text": "FreshMenu 540\nHotstar 299",
+      "ground_truth": [
+        { "item": "FreshMenu", "amount": 540, "category": "Food" },
+        { "item": "Hotstar", "amount": 299, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "12",
+      "text": "Pizza Hut 780\nPhone Bill 450",
+      "ground_truth": [
+        { "item": "Pizza Hut", "amount": 780, "category": "Food" },
+        { "item": "Phone Bill", "amount": 450, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "13",
+      "text": "Subway 350\nInternet Fiber 999",
+      "ground_truth": [
+        { "item": "Subway", "amount": 350, "category": "Food" },
+        { "item": "Internet Fiber", "amount": 999, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "14",
+      "text": "KFC 920\nNetflix 649",
+      "ground_truth": [
+        { "item": "KFC", "amount": 920, "category": "Food" },
+        { "item": "Netflix", "amount": 649, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "15",
+      "text": "Blinkit Groceries 410\nWater Bill 220",
+      "ground_truth": [
+        { "item": "Blinkit Groceries", "amount": 410, "category": "Food" },
+        { "item": "Water Bill", "amount": 220, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "16",
+      "text": "BigBasket 1500\nSpotify Family 179",
+      "ground_truth": [
+        { "item": "BigBasket", "amount": 1500, "category": "Food" },
+        { "item": "Spotify Family", "amount": 179, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "17",
+      "text": "Faasos 260\nElectricity 1800",
+      "ground_truth": [
+        { "item": "Faasos", "amount": 260, "category": "Food" },
+        { "item": "Electricity", "amount": 1800, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "18",
+      "text": "Behrouz Biryani 650\nPrime 149",
+      "ground_truth": [
+        { "item": "Behrouz Biryani", "amount": 650, "category": "Food" },
+        { "item": "Prime", "amount": 149, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "19",
+      "text": "Thalis 190\nCooling Gas 600",
+      "ground_truth": [
+        { "item": "Thalis", "amount": 190, "category": "Food" },
+        { "item": "Cooling Gas", "amount": 600, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "20",
+      "text": "Box8 420\nWiFi Router Rental 50",
+      "ground_truth": [
+        { "item": "Box8", "amount": 420, "category": "Food" },
+        { "item": "WiFi Router Rental", "amount": 50, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "21",
+      "text": "Eat.fit 500\nAdobe CC 1650",
+      "ground_truth": [
+        { "item": "Eat.fit", "amount": 500, "category": "Food" },
+        { "item": "Adobe CC", "amount": 1650, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "22",
+      "text": "Starbucks 890\nMicrosoft 365 489",
+      "ground_truth": [
+        { "item": "Starbucks", "amount": 890, "category": "Food" },
+        { "item": "Microsoft 365", "amount": 489, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "23",
+      "text": "Chai Point 120\nLPG Cylinder 1100",
+      "ground_truth": [
+        { "item": "Chai Point", "amount": 120, "category": "Food" },
+        { "item": "LPG Cylinder", "amount": 1100, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "24",
+      "text": "Haldiram 340\nProperty Tax 2100",
+      "ground_truth": [
+        { "item": "Haldiram", "amount": 340, "category": "Food" },
+        { "item": "Property Tax", "amount": 2100, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "25",
+      "text": "ITC Hotels 4500\nCable TV 350",
+      "ground_truth": [
+        { "item": "ITC Hotels", "amount": 4500, "category": "Food" },
+        { "item": "Cable TV", "amount": 350, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "26",
+      "text": "Ola Food 210\nPlayStation Plus 499",
+      "ground_truth": [
+        { "item": "Ola Food", "amount": 210, "category": "Food" },
+        { "item": "PlayStation Plus", "amount": 499, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "27",
+      "text": "Burger King 310\nTrash Pickup 180",
+      "ground_truth": [
+        { "item": "Burger King", "amount": 310, "category": "Food" },
+        { "item": "Trash Pickup", "amount": 180, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "28",
+      "text": "Wendy's 520\nXbox Game Pass 699",
+      "ground_truth": [
+        { "item": "Wendy's", "amount": 520, "category": "Food" },
+        { "item": "Xbox Game Pass", "amount": 699, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "29",
+      "text": "Taco Bell 410\nHeating Oil 900",
+      "ground_truth": [
+        { "item": "Taco Bell", "amount": 410, "category": "Food" },
+        { "item": "Heating Oil", "amount": 900, "category": "Utilities" }
+      ]
+    },
+    {
+      "bill_id": "30",
+      "text": "Chipotle 780\nDropbox 999",
+      "ground_truth": [
+        { "item": "Chipotle", "amount": 780, "category": "Food" },
+        { "item": "Dropbox", "amount": 999, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "31",
+      "text": "Panera 650\nNotion 800",
+      "ground_truth": [
+        { "item": "Panera", "amount": 650, "category": "Food" },
+        { "item": "Notion", "amount": 800, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "32",
+      "text": "Five Guys 1200\nSlack 675",
+      "ground_truth": [
+        { "item": "Five Guys", "amount": 1200, "category": "Food" },
+        { "item": "Slack", "amount": 675, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "33",
+      "text": "Shake Shack 900\nZoom 1399",
+      "ground_truth": [
+        { "item": "Shake Shack", "amount": 900, "category": "Food" },
+        { "item": "Zoom", "amount": 1399, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "34",
+      "text": "In-N-Out 400\nCoursera 2999",
+      "ground_truth": [
+        { "item": "In-N-Out", "amount": 400, "category": "Food" },
+        { "item": "Coursera", "amount": 2999, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "35",
+      "text": "Dunkin 250\nLinkedIn Premium 999",
+      "ground_truth": [
+        { "item": "Dunkin", "amount": 250, "category": "Food" },
+        { "item": "LinkedIn Premium", "amount": 999, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "36",
+      "text": "Tim Hortons 180\nGitHub Copilot 1000",
+      "ground_truth": [
+        { "item": "Tim Hortons", "amount": 180, "category": "Food" },
+        { "item": "GitHub Copilot", "amount": 1000, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "37",
+      "text": "Popeyes 440\nChatGPT Plus 1650",
+      "ground_truth": [
+        { "item": "Popeyes", "amount": 440, "category": "Food" },
+        { "item": "ChatGPT Plus", "amount": 1650, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "38",
+      "text": "Wingstop 700\nFigma 1500",
+      "ground_truth": [
+        { "item": "Wingstop", "amount": 700, "category": "Food" },
+        { "item": "Figma", "amount": 1500, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "39",
+      "text": "Nando's 1100\nCanva 499",
+      "ground_truth": [
+        { "item": "Nando's", "amount": 1100, "category": "Food" },
+        { "item": "Canva", "amount": 499, "category": "Subscription" }
+      ]
+    },
+    {
+      "bill_id": "40",
+      "text": "Costco Food Court 150\nAWS RDS estimate 4200",
+      "ground_truth": [
+        { "item": "Costco Food Court", "amount": 150, "category": "Food" },
+        { "item": "AWS RDS estimate", "amount": 4200, "category": "Utilities" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "userId": "e5419e06-378e-464d-9ff4-163482049e87",
+    "email": "test@example.com",
+    "passwordSaltB64": "IOEeCRX/WRiC8zESJtBKvw==",
+    "passwordHashB64": "b5s8YUEW01CliAV3vywdCfVf+c3j3On2A61i6jp3kyoCnMmQq4vgGh4IaaFYWh5SVoWB8+UGWiX0ngXoBOPKLg==",
+    "createdAt": "2026-04-16T18:14:54.856Z"
+  },
+  {
+    "userId": "4c19b85f-99cd-475b-aac3-1c3a17f98dce",
+    "email": "amar@gmail.com",
+    "passwordSaltB64": "591j/nOMM2j4oK14bCRkXg==",
+    "passwordHashB64": "Iz+/QVFqBDPE2A2AxF9B/nqwxij9rI3UDQXvPSKoT/0ZOPNVEg0kVE5yBqHdePiwpkonVUgn1UAPI2mjLtHBtA==",
+    "createdAt": "2026-04-16T18:26:05.601Z"
+  },
+  {
+    "userId": "9d8820db-479e-43e3-bb68-5eae6477a6d2",
+    "email": "aryan@billwise.app",
+    "name": "Aryan Anand",
+    "passwordSaltB64": "HwbZj36dFWtTFy7rFRsL9A==",
+    "passwordHashB64": "3aTiew8ddg4uxsgJWfw0pZzSkAV1x7MIUcE7fNIO+n49J8RW4Kb8VGaMsB1wU/Vbdr6vdswcMicB2PAN/ePPDA==",
+    "createdAt": "2026-04-19T17:45:45.265Z"
+  },
+  {
+    "userId": "156ab908-cbc4-4bb9-bcc7-2148d452681c",
+    "email": "demo@billwise.local",
+    "name": "Demo User",
+    "passwordSaltB64": "H9OTZi2J50ORlYTIfQAuow==",
+    "passwordHashB64": "XXReAsts+zBLzXEVZirrmpBlZna0fTndvH9Ql13ZufudY9XNjXH7efTfxbGInzQAcotyQFbtCh9/d4ChhNJTzw==",
+    "createdAt": "2026-04-19T17:51:09.461Z"
+  }
+]

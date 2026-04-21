@@ -1,0 +1,33 @@
+{
+  "billId": "3c8ee451-6dc2-4ff1-a920-f8ed0dbe9763",
+  "userId": "usr_demo",
+  "originalFilename": "food-bill.jpg",
+  "mimeType": "image/jpeg",
+  "uploadedAt": "2026-04-17T10:47:43.708Z",
+  "status": "complete",
+  "statusMessage": "Complete",
+  "activeStepIndex": 5,
+  "filePath": "/Users/amar/Documents/Saved Projects/BillWise/.billwise-data/uploads/3c8ee451-6dc2-4ff1-a920-f8ed0dbe9763-food-bill.jpg",
+  "ocrText": "",
+  "items": [
+    {
+      "item": "nil",
+      "category": "Food",
+      "amount": 840
+    }
+  ],
+  "analytics": {
+    "total": 840,
+    "categories": {
+      "Food": 840
+    },
+    "anomalies": []
+  },
+  "insights": [
+    {
+      "text": "Looks normal—no unusual charges detected.",
+      "severity": "info"
+    }
+  ],
+  "billTotal": 840
+}
