@@ -1,7 +1,9 @@
 node_modules
-.next
 .env
-*.log
+.env.local
+*.pem
+*.csv
+.next
+dist
+build
 .DS_Store
-*.zip
-*.dmg
